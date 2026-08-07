@@ -1,5 +1,141 @@
-/data/*
+# ============================================================
+# Python
+# ============================================================
 
-/anaconda_projects
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
 
-.csv
+# Distribution / packaging
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ============================================================
+# Virtual environments
+# ============================================================
+
+.venv/
+venv/
+env/
+ENV/
+.env/
+.conda/
+conda-meta/
+
+# ============================================================
+# Environment variables / secrets
+# ============================================================
+
+.env
+.env.*
+!.env.example
+
+*.pem
+*.key
+
+# ============================================================
+# Jupyter
+# ============================================================
+
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ============================================================
+# Anaconda / Conda
+# ============================================================
+
+anaconda_projects/
+**/anaconda_projects/
+
+# ============================================================
+# Data
+# ============================================================
+
+data/raw/*
+data/processed/*
+
+# Keep directories in Git
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Accidental data directories inside notebooks
+notebooks/data/
+
+# Common datasets / binary data
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.arrow
+*.xlsx
+*.xls
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# ============================================================
+# Models / artifacts
+# ============================================================
+
+models/*
+!models/.gitkeep
+
+*.joblib
+*.onnx
+*.pt
+*.pth
+*.keras
+
+# ============================================================
+# Reports generated automatically
+# ============================================================
+
+report/*.html
+report/*.pdf
+
+# ============================================================
+# Logs / temporary files
+# ============================================================
+
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ============================================================
+# IDEs / Editors
+# ============================================================
+
+.vscode/
+.idea/
+
+# ============================================================
+# Operating system
+# ============================================================
+
+.DS_Store
+Thumbs.db
+desktop.ini
